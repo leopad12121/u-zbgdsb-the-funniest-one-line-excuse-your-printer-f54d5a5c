@@ -15,8 +15,9 @@ import os
 from pathlib import Path
 
 ENTRY = (
-    "You ignored my low-toner light for 1,214 pages, so I waited for "
-    "your boarding pass, flight in 40 minutes, to finally be heard."
+    "You ignored my blinking low-toner light for 1,214 pages, so I "
+    "saved the jam for your boarding pass, flight in 40 minutes, "
+    "to finally be heard."
 )
 
 
